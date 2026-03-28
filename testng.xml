@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="MagicBricks Test Suite" parallel="none" data-provider-thread-count="2">
+
+    <test name="MagicBricks Rent Page Tests">
+     <parameter name="browser" value="chrome"/>  <!-- ← ONLY this line added -->
+        <classes>
+            <class name="runner.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
